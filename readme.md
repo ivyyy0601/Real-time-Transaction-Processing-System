@@ -8,6 +8,8 @@ The system simulates live transaction data, processes it in real time, performs 
 
 ## 🏗️ System Architecture
 
+![System Architecture](images/architecture.jpg)
+
 ```
 Python (Transaction Generator)
         ↓
@@ -23,6 +25,8 @@ Python (Transaction Generator)
                       Kibana
                 (Realtime Dashboard)
 ```
+
+![System Architecture](images/dashboard.jpg)
 
 ---
 
